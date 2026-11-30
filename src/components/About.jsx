@@ -105,8 +105,8 @@ export default function About() {
                 <div>
                   <span className="text-[11px] font-mono text-indigo-400 uppercase tracking-wider">Degree</span>
                   <h4 className="text-base font-bold text-slate-100 mt-0.5">Education</h4>
-                  <p className="text-xs font-semibold text-slate-300 mt-1">Computer Science & Engineering</p>
-                  <p className="text-xs text-slate-400 mt-1">KIIT University (2022 - 2026)</p>
+                  <p className="text-xs font-semibold text-slate-300 mt-1">B.Tech in Computer Science &amp; Engineering</p>
+                  <p className="text-xs text-slate-400 mt-1">KIIT, Bhubaneswar (Graduation: 2026 • CGPA: 7.65/10)</p>
                 </div>
               </div>
             </div>

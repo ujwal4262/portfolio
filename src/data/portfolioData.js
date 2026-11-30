@@ -54,9 +54,9 @@ export const portfolioData = {
     {
       id: "edu",
       title: "Education",
-      subtitle: "Computer Science & Engineering",
+      subtitle: "B.Tech in Computer Science & Engineering",
       icon: "GraduationCap",
-      description: "B.Tech graduate from KIIT University with strong grounding in networking, systems, and software engineering."
+      description: "KIIT – Kalinga Institute of Industrial Technology, Bhubaneswar, India (Graduation: 2026 • CGPA: 7.65/10)."
     },
     {
       id: "focus",
@@ -426,23 +426,38 @@ export const portfolioData = {
     }
   ],
 
-  education: {
-    degree: "Computer Science & Engineering",
-    qualification: "Bachelor of Technology (B.Tech)",
-    institution: "KIIT University",
-    location: "Bhubaneswar, India",
-    period: "2022 – 2026",
-    status: "Graduating 2026",
-    courses: [
-      "Software Development",
-      "Data Structures & Algorithms",
-      "Computer Networks",
-      "Database Management Systems",
-      "Cybersecurity Fundamentals",
-      "Web Development",
-      "Software Engineering & Architecture"
-    ]
-  },
+  education: [
+    {
+      id: "btech-kiit",
+      degree: "Computer Science and Engineering",
+      qualification: "Bachelor of Technology (B.Tech)",
+      institution: "KIIT – Kalinga Institute of Industrial Technology",
+      location: "Bhubaneswar, India",
+      period: "Graduation: 2026",
+      cgpa: "7.65/10",
+      description:
+        "Academic curriculum covering computer networks, operating systems, cybersecurity fundamentals, database management systems, and software engineering.",
+      courses: [
+        "Computer Networks",
+        "Cybersecurity Fundamentals",
+        "Database Management Systems",
+        "Data Structures & Algorithms",
+        "Software Engineering & Architecture",
+        "Web Development"
+      ]
+    },
+    {
+      id: "plus2-trinity",
+      degree: "+2 (Higher Secondary Education)",
+      qualification: "+2",
+      institution: "Trinity International SS & College",
+      location: "Kathmandu, Nepal",
+      period: "Graduation: 2022",
+      description:
+        "Completed +2 higher secondary studies building a strong analytical foundation in science, mathematics, and computing.",
+      courses: []
+    }
+  ],
 
   certifications: [
     {

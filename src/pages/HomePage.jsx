@@ -4,6 +4,7 @@ import About from '../components/About';
 import Skills from '../components/Skills';
 import LinuxVmSection from '../components/LinuxVmSection';
 import Projects from '../components/Projects';
+import Education from '../components/Education';
 import GithubSection from '../components/GithubSection';
 import Contact from '../components/Contact';
 
@@ -15,6 +16,7 @@ export default function HomePage() {
       <Skills />
       <LinuxVmSection />
       <Projects />
+      <Education />
       <GithubSection />
       <Contact />
     </div>

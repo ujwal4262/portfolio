@@ -162,15 +162,25 @@ def create_resume(output_filename):
     story.append(Paragraph("EDUCATION", section_heading))
     edu_data = [
         [
-            Paragraph("<b>Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</b><br/>KIIT University &bull; Bhubaneswar, Odisha, India", body_style),
-            Paragraph("<font color='#475569'><b>2022 &ndash; 2026</b></font>", ParagraphStyle('R', parent=body_style, alignment=2))
+            Paragraph("<b>Bachelor of Technology (B.Tech) in Computer Science and Engineering</b><br/>KIIT &ndash; Kalinga Institute of Industrial Technology, Bhubaneswar, India", body_style),
+            Paragraph("<font color='#475569'><b>Graduation: 2026</b></font><br/><font color='#4f46e5'><b>CGPA: 7.65/10</b></font>", ParagraphStyle('R', parent=body_style, alignment=2))
         ]
     ]
-    t_edu = Table(edu_data, colWidths=[400, 140])
+    t_edu = Table(edu_data, colWidths=[410, 130])
     t_edu.setStyle(TableStyle([('VALIGN', (0,0), (-1,-1), 'TOP'), ('LEFTPADDING', (0,0), (-1,-1), 0), ('RIGHTPADDING', (0,0), (-1,-1), 0), ('TOPPADDING', (0,0), (-1,-1), 0), ('BOTTOMPADDING', (0,0), (-1,-1), 1)]))
     story.append(t_edu)
-    story.append(Paragraph("<b>Relevant Coursework:</b> Computer Networks &amp; Protocols, Data Structures &amp; Algorithms, DBMS, Cybersecurity Fundamentals, Software Engineering, Web Development.", ParagraphStyle('Sub', parent=body_style, fontSize=8.5, leading=11)))
-    story.append(Spacer(1, 5))
+    story.append(Paragraph("<b>Relevant Coursework:</b> Computer Networks &amp; Protocols, Data Structures &amp; Algorithms, DBMS, Cybersecurity Fundamentals, Software Engineering, Web Development.", ParagraphStyle('Sub', parent=body_style, fontSize=8.3, leading=10.5)))
+    story.append(Spacer(1, 2))
+    edu_hs = [
+        [
+            Paragraph("<b>+2 (Higher Secondary Education)</b> &bull; Trinity International SS &amp; College", body_style),
+            Paragraph("<font color='#475569'><b>Graduation: 2022</b></font>", ParagraphStyle('R_hs', parent=body_style, alignment=2))
+        ]
+    ]
+    t_edu_hs = Table(edu_hs, colWidths=[410, 130])
+    t_edu_hs.setStyle(TableStyle([('VALIGN', (0,0), (-1,-1), 'TOP'), ('LEFTPADDING', (0,0), (-1,-1), 0), ('RIGHTPADDING', (0,0), (-1,-1), 0), ('TOPPADDING', (0,0), (-1,-1), 0), ('BOTTOMPADDING', (0,0), (-1,-1), 1)]))
+    story.append(t_edu_hs)
+    story.append(Spacer(1, 4))
     
     # Projects
     story.append(Paragraph("FEATURED PROJECTS", section_heading))
