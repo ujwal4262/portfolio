@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Download, Mail, Code2, Terminal, Sparkles, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, Download, Mail, Phone, Code2, Terminal, Sparkles, CheckCircle2 } from 'lucide-react';
 import { Github, Linkedin } from './Icons';
 import { portfolioData } from '../data/portfolioData';
 
@@ -68,8 +68,8 @@ export default function Hero() {
 
             {/* Main Headline */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]">
-              Computer Science Graduate &{' '}
-              <span className="gradient-text block mt-1">Full-Stack Developer</span>
+              L2 Network &amp;{' '}
+              <span className="gradient-text block mt-1">Infrastructure Engineer</span>
             </h1>
 
             {/* Animated Role Text */}
@@ -133,6 +133,13 @@ export default function Hero() {
               >
                 <Mail size={20} />
               </a>
+              <a
+                href={`tel:${portfolioData.personal.social.phone.replace(/\s+/g, '')}`}
+                className="p-2 rounded-lg hover:text-emerald-400 hover:bg-slate-800/50 transition-colors"
+                title={`Call ${portfolioData.personal.social.phone}`}
+              >
+                <Phone size={20} />
+              </a>
             </div>
           </motion.div>
 
@@ -165,7 +172,7 @@ export default function Hero() {
                 <pre className="space-y-1">
                   <div>
                     <span className="text-purple-400">const</span>{' '}
-                    <span className="text-indigo-300">developer</span> = &#123;
+                    <span className="text-indigo-300">engineer</span> = &#123;
                   </div>
                   <div className="pl-4">
                     <span className="text-slate-400">name:</span>{' '}
@@ -173,18 +180,18 @@ export default function Hero() {
                   </div>
                   <div className="pl-4">
                     <span className="text-slate-400">role:</span>{' '}
-                    <span className="text-emerald-300">"Full-Stack Developer"</span>,
+                    <span className="text-emerald-300">"L2 Support Engineer"</span>,
                   </div>
                   <div className="pl-4">
-                    <span className="text-slate-400">technologies:</span> [
+                    <span className="text-slate-400">infrastructure:</span> [
                   </div>
                   <div className="pl-8 text-amber-300">
-                    "React", "Node.js", "Python", "MongoDB"
+                    "TCP/IP &amp; VLANs", "GPON / OLT", "Linux", "RAID"
                   </div>
                   <div className="pl-4">],</div>
                   <div className="pl-4">
-                    <span className="text-slate-400">passion:</span>{' '}
-                    <span className="text-emerald-300">"Building useful products"</span>
+                    <span className="text-slate-400">focus:</span>{' '}
+                    <span className="text-emerald-300">"Data Center &amp; Network Ops"</span>
                   </div>
                   <div>&#125;;</div>
                 </pre>
@@ -193,9 +200,9 @@ export default function Hero() {
                 <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-500">
                   <span className="flex items-center space-x-1">
                     <CheckCircle2 size={12} className="text-emerald-400" />
-                    <span>0 errors, 0 warnings</span>
+                    <span>High Availability • Ready</span>
                   </span>
-                  <span>ES6 + JS</span>
+                  <span>L2 Support / CS</span>
                 </div>
               </div>
             </div>
@@ -207,7 +214,7 @@ export default function Hero() {
               className="absolute -top-4 -right-4 px-3 py-1.5 rounded-lg glass-panel border border-indigo-500/30 text-indigo-300 text-xs font-mono font-medium shadow-lg hidden sm:flex items-center space-x-1.5"
             >
               <Sparkles size={12} className="text-indigo-400" />
-              <span>React</span>
+              <span>TCP/IP &amp; VLANs</span>
             </motion.div>
 
             <motion.div
@@ -216,7 +223,7 @@ export default function Hero() {
               className="absolute -bottom-5 -left-4 px-3 py-1.5 rounded-lg glass-panel border border-purple-500/30 text-purple-300 text-xs font-mono font-medium shadow-lg hidden sm:flex items-center space-x-1.5"
             >
               <Terminal size={12} className="text-purple-400" />
-              <span>Node.js & Python</span>
+              <span>Linux &amp; Fiber Optics</span>
             </motion.div>
           </motion.div>
 

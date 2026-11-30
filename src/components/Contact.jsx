@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Send, CheckCircle2, AlertCircle, Sparkles } from 'lucide-react';
+import { Mail, Phone, Send, CheckCircle2, AlertCircle, Sparkles } from 'lucide-react';
 import { Github, Linkedin } from './Icons';
 import { portfolioData } from '../data/portfolioData';
 
@@ -106,6 +106,21 @@ export default function Contact() {
               {/* Action Buttons */}
               <div className="space-y-3 pt-2">
                 <a
+                  href={`tel:${portfolioData.personal.social.phone.replace(/\s+/g, '')}`}
+                  className="flex items-center space-x-4 p-4 rounded-2xl glass-panel border border-slate-800 hover:border-emerald-500/40 transition-all duration-200 group"
+                >
+                  <div className="p-3 rounded-xl bg-emerald-500/10 text-emerald-400 group-hover:bg-emerald-500/20 transition-colors">
+                    <Phone size={20} />
+                  </div>
+                  <div>
+                    <span className="text-[11px] font-mono text-slate-400 uppercase tracking-wider block">Call / Phone</span>
+                    <span className="text-sm font-semibold text-slate-100 group-hover:text-emerald-400 transition-colors">
+                      {portfolioData.personal.social.phone}
+                    </span>
+                  </div>
+                </a>
+
+                <a
                   href={portfolioData.personal.social.email}
                   className="flex items-center space-x-4 p-4 rounded-2xl glass-panel border border-slate-800 hover:border-indigo-500/40 transition-all duration-200 group"
                 >
@@ -113,26 +128,9 @@ export default function Contact() {
                     <Mail size={20} />
                   </div>
                   <div>
-                    <span className="text-[11px] font-mono text-slate-400 uppercase tracking-wider block">Email Me</span>
+                    <span className="text-[11px] font-mono text-slate-400 uppercase tracking-wider block">Gmail / Email Me</span>
                     <span className="text-sm font-semibold text-slate-100 group-hover:text-indigo-400 transition-colors">
                       callmeuzwal@gmail.com
-                    </span>
-                  </div>
-                </a>
-
-                <a
-                  href={portfolioData.personal.social.linkedin}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="flex items-center space-x-4 p-4 rounded-2xl glass-panel border border-slate-800 hover:border-indigo-500/40 transition-all duration-200 group"
-                >
-                  <div className="p-3 rounded-xl bg-blue-500/10 text-blue-400 group-hover:bg-blue-500/20 transition-colors">
-                    <Linkedin size={20} />
-                  </div>
-                  <div>
-                    <span className="text-[11px] font-mono text-slate-400 uppercase tracking-wider block">LinkedIn</span>
-                    <span className="text-sm font-semibold text-slate-100 group-hover:text-indigo-400 transition-colors">
-                      Connect on LinkedIn
                     </span>
                   </div>
                 </a>
@@ -141,15 +139,32 @@ export default function Contact() {
                   href={portfolioData.personal.social.github}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center space-x-4 p-4 rounded-2xl glass-panel border border-slate-800 hover:border-indigo-500/40 transition-all duration-200 group"
+                  className="flex items-center space-x-4 p-4 rounded-2xl glass-panel border border-slate-800 hover:border-purple-500/40 transition-all duration-200 group"
                 >
                   <div className="p-3 rounded-xl bg-purple-500/10 text-purple-400 group-hover:bg-purple-500/20 transition-colors">
                     <Github size={20} />
                   </div>
                   <div>
                     <span className="text-[11px] font-mono text-slate-400 uppercase tracking-wider block">GitHub</span>
-                    <span className="text-sm font-semibold text-slate-100 group-hover:text-indigo-400 transition-colors">
-                      Explore Repositories
+                    <span className="text-sm font-semibold text-slate-100 group-hover:text-purple-400 transition-colors">
+                      github.com/ujwal4262
+                    </span>
+                  </div>
+                </a>
+
+                <a
+                  href={portfolioData.personal.social.linkedin}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center space-x-4 p-4 rounded-2xl glass-panel border border-slate-800 hover:border-blue-500/40 transition-all duration-200 group"
+                >
+                  <div className="p-3 rounded-xl bg-blue-500/10 text-blue-400 group-hover:bg-blue-500/20 transition-colors">
+                    <Linkedin size={20} />
+                  </div>
+                  <div>
+                    <span className="text-[11px] font-mono text-slate-400 uppercase tracking-wider block">LinkedIn</span>
+                    <span className="text-sm font-semibold text-slate-100 group-hover:text-blue-400 transition-colors">
+                      Connect on LinkedIn
                     </span>
                   </div>
                 </a>
@@ -159,7 +174,7 @@ export default function Contact() {
             {/* Note */}
             <div className="p-4 rounded-2xl bg-indigo-500/5 border border-indigo-500/20 text-xs text-slate-400 flex items-center space-x-2">
               <Sparkles size={16} className="text-indigo-400 shrink-0" />
-              <span>Available for Full-Time Software Engineering & Development Roles.</span>
+              <span>Available for L2 Network / Data Center Support &amp; Full-Stack Engineering Roles.</span>
             </div>
           </motion.div>
 

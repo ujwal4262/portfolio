@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, ArrowUp, FileText, ExternalLink, Code2, Sparkles, Heart } from 'lucide-react';
+import { Mail, Phone, ArrowUp, FileText, ExternalLink } from 'lucide-react';
 import { Github, Linkedin } from './Icons';
 import { portfolioData } from '../data/portfolioData';
 
@@ -31,7 +31,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-slate-400 text-sm leading-relaxed max-w-lg">
-              Computer Science &amp; Engineering graduate passionate about building full-stack web applications, mobile software, scalable APIs, and intuitive UI/UX design systems.
+              Computer Science &amp; Engineering graduate with L2 ISP/network support experience, focused on networking, server infrastructure, data center operations, and full-stack software engineering.
             </p>
           </div>
 
@@ -55,6 +55,14 @@ export default function Footer() {
             >
               <Linkedin size={16} />
               <span>LinkedIn</span>
+            </a>
+
+            <a
+              href={`tel:${portfolioData.personal.social.phone.replace(/\s+/g, '')}`}
+              className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-200 text-xs font-medium transition-colors"
+            >
+              <Phone size={16} className="text-emerald-400" />
+              <span>{portfolioData.personal.social.phone}</span>
             </a>
 
             <a
@@ -155,12 +163,12 @@ export default function Footer() {
               Core Tech Stack
             </h4>
             <ul className="space-y-2.5 text-xs font-medium">
-              <li className="text-slate-400">React.js &amp; React Native</li>
-              <li className="text-slate-400">Node.js &amp; Express.js</li>
-              <li className="text-slate-400">Python &amp; Flask ML</li>
+              <li className="text-slate-400">TCP/IP, VLAN, Routing &amp; Switching</li>
+              <li className="text-slate-400">GPON, EPON, OLT &amp; ONU/ONT</li>
+              <li className="text-slate-400">Linux, Windows Server &amp; RAID</li>
+              <li className="text-slate-400">SecureCRT, Wireshark &amp; Packet Tracer</li>
+              <li className="text-slate-400">React.js, Node.js &amp; Python</li>
               <li className="text-slate-400">MongoDB &amp; MySQL</li>
-              <li className="text-slate-400">Figma UI/UX Prototyping</li>
-              <li className="text-slate-400">Tailwind CSS &amp; Framer Motion</li>
             </ul>
           </div>
 
@@ -188,6 +196,14 @@ export default function Footer() {
               >
                 <Linkedin size={15} />
                 <span>LinkedIn Profile</span>
+              </a>
+
+              <a
+                href={`tel:${portfolioData.personal.social.phone.replace(/\s+/g, '')}`}
+                className="flex items-center space-x-2 text-slate-400 hover:text-white transition-colors"
+              >
+                <Phone size={15} />
+                <span>{portfolioData.personal.social.phone}</span>
               </a>
 
               <a

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import {
   Code,
@@ -22,14 +22,14 @@ import {
   DatabaseZap,
   Flame,
   HardDrive,
-  GitBranch
+  GitBranch,
+  Activity,
+  Radio
 } from 'lucide-react';
 import { Github, FigmaIcon as Figma } from './Icons';
 import { portfolioData } from '../data/portfolioData';
 
 export default function Skills() {
-  const [activeCategory, setActiveCategory] = useState('all');
-
   const iconMap = {
     Coffee: <Coffee className="text-amber-400" size={18} />,
     FileCode2: <FileCode2 className="text-yellow-400" size={18} />,
@@ -51,15 +51,22 @@ export default function Skills() {
     GitBranch: <GitBranch className="text-orange-500" size={18} />,
     Github: <Github className="text-slate-200" size={18} />,
     Figma: <Figma className="text-pink-400" size={18} />,
-    Code: <Code className="text-blue-400" size={18} />
+    Code: <Code className="text-blue-400" size={18} />,
+    Activity: <Activity className="text-cyan-400" size={18} />,
+    Radio: <Radio className="text-emerald-400" size={18} />,
+    CheckCircle2: <CheckCircle2 className="text-indigo-400" size={18} />
   };
 
   const categories = [
+    { id: 'networking', title: 'Networking', icon: <Network size={18} />, items: portfolioData.skills.networking },
+    { id: 'isp-ops', title: 'ISP Operations', icon: <Radio size={18} />, items: portfolioData.skills.ispOperations },
+    { id: 'systems-infra', title: 'Systems & Infrastructure', icon: <HardDrive size={18} />, items: portfolioData.skills.systemsInfra },
+    { id: 'monitoring', title: 'Monitoring & Operations', icon: <Activity size={18} />, items: portfolioData.skills.monitoring },
+    { id: 'tools', title: 'Diagnostic & Dev Tools', icon: <Wrench size={18} />, items: portfolioData.skills.tools },
     { id: 'languages', title: 'Programming Languages', icon: <Code size={18} />, items: portfolioData.skills.programming },
     { id: 'frontend', title: 'Frontend', icon: <Atom size={18} />, items: portfolioData.skills.frontend },
     { id: 'backend', title: 'Backend', icon: <Server size={18} />, items: portfolioData.skills.backend },
-    { id: 'databases', title: 'Databases', icon: <Database size={18} />, items: portfolioData.skills.databases },
-    { id: 'tools', title: 'Tools & IDEs', icon: <Wrench size={18} />, items: portfolioData.skills.tools }
+    { id: 'databases', title: 'Databases', icon: <Database size={18} />, items: portfolioData.skills.databases }
   ];
 
   return (
@@ -75,7 +82,7 @@ export default function Skills() {
             Technical Skills
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">
-            Modern tools, languages, and frameworks I use to bring software products to life.
+            Networking, ISP operations, server infrastructure, monitoring, and software technologies I work with.
           </p>
           <div className="w-12 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto rounded-full" />
         </div>
@@ -116,13 +123,13 @@ export default function Skills() {
             </motion.div>
           ))}
 
-          {/* Development Concepts Card */}
+          {/* Core & Infrastructure Concepts Card */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: 0.5 }}
-            className="glass-panel p-6 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition-all duration-300 md:col-span-2 lg:col-span-1 flex flex-col justify-between group"
+            className="glass-panel p-6 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition-all duration-300 md:col-span-2 lg:col-span-3 flex flex-col justify-between group"
           >
             <div>
               <div className="flex items-center space-x-3 mb-5 pb-3 border-b border-slate-800/80">
@@ -130,7 +137,7 @@ export default function Skills() {
                   <Brain size={18} />
                 </div>
                 <h3 className="text-lg font-bold text-slate-100 tracking-tight">
-                  Development Concepts
+                  Infrastructure &amp; Engineering Concepts
                 </h3>
               </div>
 

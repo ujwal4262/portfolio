@@ -2,6 +2,7 @@ import React from 'react';
 import Hero from '../components/Hero';
 import About from '../components/About';
 import Skills from '../components/Skills';
+import LinuxVmSection from '../components/LinuxVmSection';
 import Projects from '../components/Projects';
 import GithubSection from '../components/GithubSection';
 import Contact from '../components/Contact';
@@ -12,6 +13,7 @@ export default function HomePage() {
       <Hero />
       <About />
       <Skills />
+      <LinuxVmSection />
       <Projects />
       <GithubSection />
       <Contact />

@@ -5,12 +5,12 @@ import { portfolioData } from '../data/portfolioData';
 
 export default function About() {
   const highlightPoints = [
-    'Level 2 Network & Tech Support',
-    'Full-stack web development',
-    'Web & mobile applications',
-    'Backend systems & REST APIs',
-    'Network troubleshooting & routing',
-    'Relational & NoSQL databases'
+    'L2 ISP & Network Support',
+    'TCP/IP, VLAN, Routing & Switching',
+    'GPON, EPON, OLT & ONU/ONT',
+    'Linux, Windows Server & RAID',
+    'Network Monitoring & Incidents',
+    'Full-Stack Web & API Systems'
   ];
 
   return (
@@ -47,7 +47,7 @@ export default function About() {
             </p>
 
             <p className="text-slate-400 leading-relaxed text-sm sm:text-base">
-              With a strong grounding in Computer Science fundamentals and practical experience in ISP network operations, I focus on transforming complex ideas into clean, efficient code. I enjoy designing intuitive client-side interfaces while building robust server architectures, database schemas, and dependable network communications.
+              With a strong grounding in Computer Science fundamentals and practical L2 ISP network operations, I focus on maintaining reliable, secure, and high-availability IT infrastructure. I am a quick learner with strong problem-solving skills, interested in data center operations, server hardware management, infrastructure monitoring, and critical facility management—alongside building clean full-stack applications.
             </p>
 
             {/* Core Domain Tags Grid */}
@@ -119,8 +119,8 @@ export default function About() {
                 <div>
                   <span className="text-[11px] font-mono text-purple-400 uppercase tracking-wider">Specialization</span>
                   <h4 className="text-base font-bold text-slate-100 mt-0.5">Focus</h4>
-                  <p className="text-xs font-semibold text-slate-300 mt-1">Full-Stack Development</p>
-                  <p className="text-xs text-slate-400 mt-1">React, Node.js, REST APIs, & Cloud Databases</p>
+                  <p className="text-xs font-semibold text-slate-300 mt-1">Networking, Infrastructure &amp; Dev</p>
+                  <p className="text-xs text-slate-400 mt-1">TCP/IP, Fiber Optics, Linux, Server Hardware &amp; Full-Stack</p>
                 </div>
               </div>
             </div>
@@ -133,8 +133,8 @@ export default function About() {
                 <div>
                   <span className="text-[11px] font-mono text-pink-400 uppercase tracking-wider">Domains</span>
                   <h4 className="text-base font-bold text-slate-100 mt-0.5">Interests</h4>
-                  <p className="text-xs font-semibold text-slate-300 mt-1">Web • Mobile • Networks • AI</p>
-                  <p className="text-xs text-slate-400 mt-1">Network resilience & scalable modern applications</p>
+                  <p className="text-xs font-semibold text-slate-300 mt-1">Data Centers • Networks • Servers • Web</p>
+                  <p className="text-xs text-slate-400 mt-1">Data center operations, hardware management &amp; critical facilities</p>
                 </div>
               </div>
             </div>

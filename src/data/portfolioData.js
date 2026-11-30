@@ -2,19 +2,19 @@ export const portfolioData = {
   personal: {
     name: "Ujwal Yadav",
     initials: "UY",
-    title: "Computer Science Graduate & Full-Stack Developer",
-    headline: "Building Modern Web & Mobile Applications",
+    title: "L2 Network & Infrastructure Support Engineer | Computer Science Graduate",
+    headline: "Reliable Networks, IT Infrastructure & Modern Systems",
     smallIntro: "Hello, I'm Ujwal Yadav",
     supportingText:
-      "I build modern web and mobile applications with clean architecture, intuitive interfaces, and scalable backend systems.",
+      "Computer Science Engineering graduate with experience in L2 ISP/network support and a strong foundation in TCP/IP, routing, switching, VLANs, fiber optics, Linux, server administration, and infrastructure reliability.",
     aboutIntro:
-      "I’m a Computer Science & Engineering graduate currently working as a Level 2 Support Engineer at WebSurfer Nepal Communication System in Kathmandu. My expertise combines full-stack web and mobile development with hands-on network troubleshooting and infrastructure reliability.",
+      "I’m a Computer Science Engineering graduate currently working as a Level 2 Support Engineer at WebSurfer Nepal Communication System in Kathmandu. With hands-on experience in L2 ISP/network support, I specialize in TCP/IP, routing, switching, VLANs, fiber optics, server administration, and Linux fundamentals—with a strong interest in data center operations, server hardware management, infrastructure monitoring, and critical facility management.",
     roles: [
       "Level 2 Support Engineer",
+      "L2 Network & Infrastructure Engineer",
+      "Data Center Operations Enthusiast",
+      "Linux & Server Administrator",
       "Full-Stack Developer",
-      "Web Developer",
-      "App Developer",
-      "Software Engineer",
       "Problem Solver"
     ],
     location: "Rupani-01, Saptari, Nepal",
@@ -26,21 +26,21 @@ export const portfolioData = {
       resume: "/resume.pdf"
     },
     heroCodeVisual: {
-      filename: "developer.js",
-      code: `const developer = {
+      filename: "profile.js",
+      code: `const engineer = {
   name: "Ujwal Yadav",
-  role: "Full-Stack Developer",
-  technologies: [
-    "React",
-    "Node.js",
-    "Python",
-    "MongoDB",
-    "Figma"
+  role: "L2 Network & Support Engineer",
+  infrastructure: [
+    "TCP/IP & VLANs",
+    "GPON / EPON / OLT",
+    "Linux & Windows Server",
+    "Server Hardware & RAID",
+    "Fiber Optics"
   ],
-  passion: "Building useful products"
+  focus: "High-Availability Data Centers"
 };`
     },
-    floatingBadges: ["React", "JavaScript", "Node.js", "Python", "MongoDB", "Figma"]
+    floatingBadges: ["TCP/IP & VLANs", "Linux & Servers", "GPON / OLT", "Fiber Optics", "Wireshark", "SecureCRT"]
   },
 
   aboutCards: [
@@ -56,25 +56,53 @@ export const portfolioData = {
       title: "Education",
       subtitle: "Computer Science & Engineering",
       icon: "GraduationCap",
-      description: "B.Tech candidate at KIIT University with focus on software engineering fundamentals."
+      description: "B.Tech graduate from KIIT University with strong grounding in networking, systems, and software engineering."
     },
     {
       id: "focus",
       title: "Focus",
-      subtitle: "Full-Stack Development",
+      subtitle: "Networking & Data Center Ops",
       icon: "Code2",
-      description: "End-to-end web & mobile applications with modern JS/TS, Python, and UI design stacks."
+      description: "L2 network troubleshooting, server hardware & RAID, Linux/Windows Server administration, and high-availability IT infrastructure."
     },
     {
       id: "interests",
       title: "Interests",
-      subtitle: "Web • Mobile • Backend • AI • UI/UX",
+      subtitle: "Data Centers • Networks • Systems • Dev",
       icon: "Sparkles",
-      description: "Exploring scalable architectures, microservices, AI workflows, and Figma design systems."
+      description: "Data center operations, server hardware management, infrastructure monitoring, critical facility management, and automation."
     }
   ],
 
   skills: {
+    networking: [
+      { name: "TCP/IP", icon: "Network" },
+      { name: "VLAN", icon: "Layers" },
+      { name: "Routing", icon: "GitBranch" },
+      { name: "Switching", icon: "Cpu" },
+      { name: "Subnetting", icon: "Network" },
+      { name: "DNS / DHCP / PPPoE", icon: "ShieldCheck" }
+    ],
+    ispOperations: [
+      { name: "GPON", icon: "Radio" },
+      { name: "EPON", icon: "Radio" },
+      { name: "OLT", icon: "Server" },
+      { name: "ONU/ONT Troubleshooting", icon: "Cpu" },
+      { name: "FTTH", icon: "Network" }
+    ],
+    systemsInfra: [
+      { name: "Linux (Daily Use)", icon: "Terminal" },
+      { name: "Windows Server", icon: "Server" },
+      { name: "Virtual Machines (VMs)", icon: "Layers" },
+      { name: "Server Hardware", icon: "HardDrive" },
+      { name: "RAID", icon: "Database" },
+      { name: "Fiber Optics", icon: "Activity" }
+    ],
+    monitoring: [
+      { name: "Network Monitoring", icon: "Activity" },
+      { name: "Incident Management", icon: "ShieldCheck" },
+      { name: "Root Cause Analysis (RCA)", icon: "CheckCircle2" }
+    ],
     programming: [
       { name: "Java", icon: "Coffee" },
       { name: "JavaScript", icon: "FileCode2" },
@@ -103,24 +131,26 @@ export const portfolioData = {
       { name: "SQLite", icon: "HardDrive" }
     ],
     tools: [
-      { name: "Figma", icon: "Figma" },
+      { name: "SecureCRT", icon: "Terminal" },
+      { name: "Cisco Packet Tracer", icon: "Network" },
+      { name: "Wireshark", icon: "ShieldCheck" },
       { name: "Git", icon: "GitBranch" },
       { name: "GitHub", icon: "Github" },
-      { name: "Android Studio", icon: "Smartphone" },
       { name: "VS Code", icon: "Code" },
-      { name: "Cisco Packet Tracer", icon: "Network" },
-      { name: "Wireshark (Basic)", icon: "ShieldCheck" }
+      { name: "Figma", icon: "Figma" },
+      { name: "Android Studio", icon: "Smartphone" }
     ],
     concepts: [
+      { name: "Data Center Operations" },
+      { name: "Virtualization & VMs" },
+      { name: "Critical Facility Management" },
+      { name: "High-Availability IT Infrastructure" },
       { name: "Computer Networks & Protocols" },
+      { name: "Server Administration" },
       { name: "Data Structures & Algorithms" },
       { name: "Object-Oriented Programming" },
-      { name: "Responsive Design" },
-      { name: "UI/UX Prototyping" },
-      { name: "Authentication" },
-      { name: "Debugging" },
-      { name: "Performance Optimization" },
-      { name: "Agile Development" }
+      { name: "Authentication & Security" },
+      { name: "Troubleshooting & Debugging" }
     ]
   },
 
@@ -288,6 +318,54 @@ export const portfolioData = {
     }
   ],
 
+  dailyLinuxVm: {
+    badge: "Daily Practice & Lab Operations",
+    title: "Daily Experience in Linux & VMs",
+    subtitle:
+      "Hands-on daily workflow managing Linux systems and virtualized environments for server administration, networking labs, and troubleshooting.",
+    items: [
+      {
+        id: "linux-daily",
+        title: "Linux Daily Administration",
+        icon: "Terminal",
+        tag: "Daily Workflow",
+        description:
+          "Working daily in Linux environments for system administration, troubleshooting, and service management.",
+        points: [
+          "CLI file system navigation, user/group permissions, and package management",
+          "Service & process inspection, resource monitoring, and log analysis",
+          "SSH remote access setup, firewall/port checks, and shell workflow tasks"
+        ]
+      },
+      {
+        id: "vm-daily",
+        title: "Virtual Machines (VMs) & Lab Environments",
+        icon: "Layers",
+        tag: "Virtualization",
+        description:
+          "Deploying, maintaining, and testing isolated Linux and Windows Server guest instances.",
+        points: [
+          "OS installation, virtual CPU/RAM/storage allocation, and disk management",
+          "Snapshot management, rollback recovery, and cloning for safe testing",
+          "Configuring NAT, host-only, and bridged virtual network adapters"
+        ]
+      },
+      {
+        id: "net-diag-daily",
+        title: "Network & Server Diagnostics in VMs",
+        icon: "Network",
+        tag: "Infrastructure",
+        description:
+          "Simulating and verifying multi-host networking, routing, and service availability.",
+        points: [
+          "Configuring static IPs, subnetting, DNS resolution, and gateway routing",
+          "Troubleshooting connectivity and latency across guest OS interfaces",
+          "Running packet & port diagnostics across virtualized server environments"
+        ]
+      }
+    ]
+  },
+
   experience: [
     {
       id: "exp-websurfer",
@@ -302,10 +380,9 @@ export const portfolioData = {
       description:
         "Providing Level 2 network support and infrastructure troubleshooting at WebSurfer Nepal, ensuring high availability, rapid incident resolution, and reliable broadband connectivity for enterprise and residential clients.",
       highlights: [
-        "Troubleshooting and resolving escalated GPON, FTTH, routing, DNS, DHCP, and PPPoE connectivity issues.",
-        "Monitoring network switches, OLTs, and CPE/ONT routers to diagnose packet drop, latency, and throughput degradation.",
-        "Coordinating with Level 3 network engineers and field transmission teams to resolve link outages and physical fiber faults.",
-        "Performing root cause analysis (RCA) and maintaining ticketing workflows to improve first-contact resolution rates."
+        "Troubleshooting and resolving escalated GPON/EPON, FTTH, VLAN, routing, switching, DNS, DHCP, and PPPoE connectivity issues.",
+        "Monitoring core switches, OLTs, and ONU/ONT routers to diagnose packet drop, latency, and link stability.",
+        "Managing escalated incidents, performing root cause analysis (RCA), and collaborating with L3 network engineers and field transmission teams to resolve outages and fiber faults."
       ]
     },
     {
@@ -368,6 +445,14 @@ export const portfolioData = {
   },
 
   certifications: [
+    {
+      id: "cert-3",
+      name: "Advanced Cybersecurity",
+      organization: "Cisco Networking Academy",
+      date: "2025",
+      credentialUrl: "#",
+      description: "Advanced training covering network defense, threat detection, endpoint security, access control, and security incident response."
+    },
     {
       id: "cert-1",
       name: "Introduction to Cybersecurity",
