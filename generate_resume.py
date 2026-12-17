@@ -105,7 +105,7 @@ def create_resume(output_filename):
         "<a href='tel:+9779811777551' color='#4f46e5'>+977 9811777551</a> &bull; "
         "<a href='mailto:callmeuzwal@gmail.com' color='#4f46e5'>callmeuzwal@gmail.com</a> &bull; "
         "<a href='https://github.com/ujwal4262' color='#4f46e5'>github.com/ujwal4262</a> &bull; "
-        "Rupani-01, Saptari, Nepal",
+        "Tikathali, Lalitpur, Nepal",
         contact_style
     ))
     story.append(Spacer(1, 5))

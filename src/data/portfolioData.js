@@ -17,7 +17,7 @@ export const portfolioData = {
       "Full-Stack Developer",
       "Problem Solver"
     ],
-    location: "Rupani-01, Saptari, Nepal",
+    location: "Tikathali, Lalitpur, Nepal",
     social: {
       phone: "+977 9811777551",
       github: "https://github.com/ujwal4262",
